@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TennisIQ: видео с тренировок не храним в репозитории
+data/videos/
+*.mp4
+*.mov
